@@ -1,0 +1,1049 @@
+=== Task 1 ===
+User: What fraction of Japan's population is Taiwan's population as of 2025?
+Thought: To find the fraction of Japan's population that Taiwan's population represents as of 2025, I need to know the projected populations of both Japan and Taiwan for that year.
+Action: Search[Japan population 2025 projection]
+Observation: Population Projection for Japan: 10.87 million in 2060 (see Table 1-2). The low-fertility projection leads to a more rapid decline in the size of this age group; it is projected that this demographic group will shrink below 10 million in 2030, and eventually decrease to as little as 5.62 million by 2060 (see Table 1-3).     Examining the declines of the young-age population in terms of percentage of the total population, according to the medium-fertility projection, the share is expected to continue to shrink from 13.1% as of 2010 to 11.0% in 2025, drop below 10% in 2044, and eventually decrease to 9.1% in 2060 (see Table 1-1 and Figure 1-4).     The high-fertility projection shows a somewhat slower decline in the percentage of children, falling below the 13% mark in 2013 and reaching 11.5% by 2060 (see Table 1-2). [...] of the medium-fertility projection, the population of this age group is expected to continue to decrease below 80 million in 2013, below 70 million in 2027, and below 50 million in 2051, and eventually drop to 44.18 million by 2060 (see Table 1-1 and Figure 1-3).     According to the projections based on the high- and low-fertility assumptions, the working-age population trends exhibit the same overall behavior as those based on the medium-fertility assumptions until 2025. After 2025, the depopulation of this age group is expected to be slower in the high-fertility projection, not dropping below 50 million until 2058 and reaching 49.09 million by 2060 (see Table 1-2).     According to the low-fertility projection, the working-age population is expected to decrease more rapidly, falling [...] (medium-mortality) projection, and the size and proportion of the elderly population, in particular, are larger (see Table 2-2 and Table 3-4).   ---  C. The Results of Projections According to   @@the High- and Low-Fertility Assumptions with High- and  @@Low-Mortality Assumptions\ In the Population Projections for Japan, we made four additional possible projections combining the high- and low-fertility assumptions and the high- and low-mortality assumption, respectively, in addition to the aforementioned projections. According to the high-fertility (low-mortality) projection, which results in the highest total population, the total population may potentially be as high as 96.02 million in 2060. In contrast, in the low-fertility (high-mortality) projection, which results in the lowest (https://www.ipss.go.jp/site-ad/index_english/esuikei/econ2.html)
+Japan Population Pyramid 2025 - Demographics & Birth Statistics: population needs with environmental protection through efficient resource use, renewable energy adoption, and conservation strategies in Japan. [...] economic benefits, while immigration can help address labor shortages and demographic challenges. Government policies on migration influence economic development, cultural diversity, and demographic sustainability in Japan. [...] development assistance for sustainable urban growth across developing nations. (https://www.populationpyramids.org/japan)
+Demographics of Japan: Based on 2012 data from the National Institute of Population and Social Security Research, Japan's population will keep declining by about one million people every year in the coming decades, which would leave it with a population of around 70 million by 2060 and 42 million by early 22nd century if the current projections do not change. More than 40% of the population is expected to be over the age of 65 in 2060. In 2021, the population declined by 644,000, the largest drop on record since 1945 and also reflecting a record low of 831,000 births. In 2013, more than 20 percent of the population of Japan were aged 65 and over. Many reasons are behind the decline, including the declining birthrates, as well as the ratio of men to women since the last measurements from the years of 2006 and [...] ### Population density
+
+[edit]
+
+.svg)
+
+A map of Japan's population density by municipality, July 2025.
+
+In 2025, Japan's population density was 338 people per square kilometer (875 people per square mile). It ranks 41st in a list of countries by population density. Between 1955 and 1989, land prices in the six largest cities increased by 15,000%, +12% per year compounded. Urban land prices generally increased 40% from 1980 to 1987. In the six largest cities, the price of land doubled over that period. For many families, this trend put housing in central cities out of reach. [...] See also: Demographics of the Empire of Japan and Demographic history of Japan before the Meiji Restoration
+
+As of 2025, Japan was the world's twelfth-most populous country. Japan's population had declined by 0.8 percent from the time of the 2012 census, the first time it had declined since the 1945 census.
+
+Since 2010, Japan has experienced net population loss due to falling birth rates and minimal immigration, despite having one of the highest life expectancies in the world, at 85.00 years in 2016. It stood at 81.25 in 2006. Using the annual estimate for October of each year, the population peaked in 2008 at 128,083,960 and had fallen by 2,983,352 by October 2021. (https://en.wikipedia.org/wiki/Demographics_of_Japan)
+Japan Population (2026) - Worldometer: Yearly Population Growth Rate (%)
+
+ The current population of Japan is 122,648,562 as of Thursday, March 12, 2026, based on Worldometer's elaboration of the latest United Nations data1.
+ Japan 2026 population is estimated at 122,427,731 people at mid-year.
+ Japan population is equivalent to 1.47% of the total world population.
+ Japan ranks number 12 in the list of countries (and dependencies) by population.
+ The population density in Japan is 336 per Km² (870 people per mi²).
+ The total land area is 364,555 Km² (140,755 sq. miles).
+ 93.35% of the population is urban (114,292,213 people in 2026)
+ The median age in Japan is 50.2 years.
+
+1. U.N. Dept. of Economic and Social Affairs - Population Division. World Population Prospects: The 2024 Revision. (Medium-fertility variant). (https://www.worldometers.info/world-population/japan-population/)
+Japan: total population forecast 2025-2120: Free + Premium Statistics
+ Reports
+ Market Insights
+
+1 All prices do not include sales tax. The account requires an annual contract and will renew after one year to the regular list price.
+
+Compare accounts
+
+Learn more about how Statista can support your business.
+
+Statistics Bureau of Japan. (November 21, 2025). Forecast of the total population in Japan from 2025 to 2120 (in millions) [Graph]. In Statista. Retrieved March 24, 2026, from 
+
+Statistics Bureau of Japan. "Forecast of the total population in Japan from 2025 to 2120 (in millions)." Chart. November 21, 2025. Statista. Accessed March 24, 2026. 
+
+Statistics Bureau of Japan. (2025). Forecast of the total population in Japan from 2025 to 2120 (in millions). Statista. Statista Inc.. Accessed: March 24, 2026. [...] Advertisement
+
+Advertisement
+
+ Society›
+ Demographics
+
+Premium 
+
+Premium statistics
+
+Industry-specific and extensively researched technical data (partially from exclusive partnerships).   
+  
+A paid subscription is required for full access.
+
+Read more
+
+# Projection of total population Japan 2025-2120
+
+Published by C. Textor,  Dec 3, 2025
+
+As of 2025, the total population in Japan was estimated to be approximately \\\\\ million people. The projection for 2100 indicated an almost \\ percent decrease in population to around \\\\\ million people.
+
+Log in or register to access precise data.
+
+Advertisement
+
+Advertisement
+
+## Forecast of the total population in Japan from 2025 to 2120 (in millions) [...] Statistics Bureau of Japan. "Forecast of The Total Population in Japan from 2025 to 2120 (in Millions)." Statista, Statista Inc., 21 Nov 2025, 
+
+Statistics Bureau of Japan, Forecast of the total population in Japan from 2025 to 2120 (in millions) Statista,  (last visited March 24, 2026)
+
+Forecast of the total population in Japan from 2025 to 2120 (in millions) [Graph], Statistics Bureau of Japan, November 21, 2025. [Online]. Available: 
+
+Advertisement (https://www.statista.com/statistics/607427/japan-forecast-total-population/?srsltid=AfmBOorwvAr1kUEPZBnT0D1zAowprAwoTa4NRGQZVjc8y5popm78U37k)
+Thought: I need to find the projected population of Japan for 2025, but the search results did not provide a clear number. I should try a more specific query to find the exact population projection for Japan in 2025.
+Action: Search[Japan population projection 2025]
+Observation: Population Projection for Japan: 10.87 million in 2060 (see Table 1-2). The low-fertility projection leads to a more rapid decline in the size of this age group; it is projected that this demographic group will shrink below 10 million in 2030, and eventually decrease to as little as 5.62 million by 2060 (see Table 1-3).     Examining the declines of the young-age population in terms of percentage of the total population, according to the medium-fertility projection, the share is expected to continue to shrink from 13.1% as of 2010 to 11.0% in 2025, drop below 10% in 2044, and eventually decrease to 9.1% in 2060 (see Table 1-1 and Figure 1-4).     The high-fertility projection shows a somewhat slower decline in the percentage of children, falling below the 13% mark in 2013 and reaching 11.5% by 2060 (see Table 1-2). [...] (medium-mortality) projection, and the size and proportion of the elderly population, in particular, are larger (see Table 2-2 and Table 3-4).   ---  C. The Results of Projections According to   @@the High- and Low-Fertility Assumptions with High- and  @@Low-Mortality Assumptions\ In the Population Projections for Japan, we made four additional possible projections combining the high- and low-fertility assumptions and the high- and low-mortality assumption, respectively, in addition to the aforementioned projections. According to the high-fertility (low-mortality) projection, which results in the highest total population, the total population may potentially be as high as 96.02 million in 2060. In contrast, in the low-fertility (high-mortality) projection, which results in the lowest [...] population is expected to decrease more rapidly, falling below 50 million in 2047 and below 40 million in 2060 to 39.71 million (see Table 1-3).    Looking at the proportion of the population in the working age group, according to the medium-fertility projection, it is seen that the proportion will continue to fall from its 2010 share of 63.8%, declining to below 60.0% in 2017, reaching 53.9% (approximately ten percentage points lower than the current level) in 2040, and eventually declining to 50.9% by 2060 (see Table 1-1 and Figure 1-4).    In the high-fertility projection as well, the population share of the working-age group shows a constant decline from the start of the projection period, reaching 51.9% in 2060, just 1 percentage point higher than the result of the medium-fertility (https://www.ipss.go.jp/site-ad/index_english/esuikei/econ2.html)
+Japan Population - Trading Economics: ##### Members
+
+##### 
+
+# Japan Population
+
+## The total population in Japan was estimated at 123.8 million people in 2024, according to the latest census figures and projections from Trading Economics. Looking back, in the year of 1950, Japan had a population of 83.2 million people. source: Statistics Bureau of Japan
+
+## 
+
+### Population in Japan is expected to reach 123.50 Million by the end of 2025, according to Trading Economics global macro models and analysts expectations. In the long-term, the Japan Population is projected to trend around 122.80 Million in 2026 and 122.00 Million in 2027, according to our econometric models. (https://tradingeconomics.com/japan/population)
+Japan Population Pyramid 2025 - Demographics & Birth Statistics: population needs with environmental protection through efficient resource use, renewable energy adoption, and conservation strategies in Japan. [...] systems directly influences Japan's ability to harness demographic dividends and manage demographic transitions successfully. [...] Population Growth Trajectory: This chart reveals Japan's population growth pattern from 1970 to 2024, showing whether the country experienced steady growth, rapid expansion, or demographic transition phases. The curve shape indicates the stage of demographic development and helps predict future population trends.
+
+Population Aging Trend: The median age progression illustrates Japan's demographic transition speed and aging trajectory. Steep increases indicate rapid population aging, while gradual changes suggest balanced demographic development. This metric is crucial for understanding societal and economic pressures. (https://www.populationpyramids.org/japan)
+Demographics of Japan - Wikipedia: Based on 2012 data from the National Institute of Population and Social Security Research, Japan's population will keep declining by about one million people every year in the coming decades, which would leave it with a population of around 70 million by 2060 and 42 million by early 22nd century if the current projections do not change. More than 40% of the population is expected to be over the age of 65 in 2060. In 2021, the population declined by 644,000, the largest drop on record since 1945 and also reflecting a record low of 831,000 births. In 2013, more than 20 percent of the population of Japan were aged 65 and over. Many reasons are behind the decline, including the declining birthrates, as well as the ratio of men to women since the last measurements from the years of 2006 and [...] ### Population density
+
+[edit]
+
+.svg)
+
+A map of Japan's population density by municipality, July 2025.
+
+In 2025, Japan's population density was 338 people per square kilometer (875 people per square mile). It ranks 41st in a list of countries by population density. Between 1955 and 1989, land prices in the six largest cities increased by 15,000%, +12% per year compounded. Urban land prices generally increased 40% from 1980 to 1987. In the six largest cities, the price of land doubled over that period. For many families, this trend put housing in central cities out of reach. [...] See also: Demographics of the Empire of Japan and Demographic history of Japan before the Meiji Restoration
+
+As of 2025, Japan was the world's twelfth-most populous country. Japan's population had declined by 0.8 percent from the time of the 2012 census, the first time it had declined since the 1945 census.
+
+Since 2010, Japan has experienced net population loss due to falling birth rates and minimal immigration, despite having one of the highest life expectancies in the world, at 85.00 years in 2016. It stood at 81.25 in 2006. Using the annual estimate for October of each year, the population peaked in 2008 at 128,083,960 and had fallen by 2,983,352 by October 2021. (https://en.wikipedia.org/wiki/Demographics_of_Japan)
+Japan Population (2026) - Worldometer: Yearly Population Growth Rate (%)
+
+ The current population of Japan is 122,648,562 as of Thursday, March 12, 2026, based on Worldometer's elaboration of the latest United Nations data1.
+ Japan 2026 population is estimated at 122,427,731 people at mid-year.
+ Japan population is equivalent to 1.47% of the total world population.
+ Japan ranks number 12 in the list of countries (and dependencies) by population.
+ The population density in Japan is 336 per Km² (870 people per mi²).
+ The total land area is 364,555 Km² (140,755 sq. miles).
+ 93.35% of the population is urban (114,292,213 people in 2026)
+ The median age in Japan is 50.2 years.
+
+1. U.N. Dept. of Economic and Social Affairs - Population Division. World Population Prospects: The 2024 Revision. (Medium-fertility variant). (https://www.worldometers.info/world-population/japan-population/)
+Thought: I still need the projected population of Japan for 2025, but the search results did not provide a clear number. I should also find the projected population of Taiwan for 2025 to calculate the fraction. Let's first search for Taiwan's population projection for 2025.
+Action: Search[Taiwan population projection 2025]
+Observation: Taiwan's birth rate projections 'too optimistic,' minister concedes: 2024 report projections
+
+In the NDC's 2024 population report, it used Taiwan's 2023 total fertility rate (TFR) of 0.87 as a basis to project three scenarios for future fertility -- a high scenario of 1.3, a medium scenario of 1.0, and a low scenario of 0.8.
+
+TFR refers to the average number of babies a woman will have during her lifetime. It must stay at or above 2.1 for a population to replace itself absent migration.
+
+Based on those varying scenarios, the NDC projected that Taiwan's population would fall from a high of 23.6 million in 2019 to between 14.4 million (low variant) and 15.8 million (high variant) by 2070, or 61.4 percent to 67.7 percent of the 2024 population. [...] Taiwan's 2025 crude birth rate stood at 4.62 per 1,000 people. While the government has yet to announce the official TFR, Newsweek has estimated that is likely to be around 0.72, making Taiwan's birth rate the lowest in the world.
+
+Big problem, no easy fix
+
+The central government has had few solutions, as annual births in Taiwan have plummeted from over 193,000 in 2017 to 165,244 in 2020 and 107,812 in 2025, according to Ministry of the Interior statistics.
+
+During Monday's hearing, lawmakers urged Yeh to study the example of South Korea, where the total fertility rate rose from a low of 0.72 in 2023 to 0.8 in 2025, driven by an increase in marriages and pro-natal policies. [...] Yeh said a revised version of the NDC's "Population Projections for the Republic of China (Taiwan): 2024-2070" was due to be published in August.
+
+"This time, the hypothetical scenarios and statistical model will be revised to assume the worst-case scenario for population conditions," Yeh said.
+
+Yeh made the remarks after Taiwan's government reported an all-time monthly low of 6,523 births in February.
+
+Births in 2025 fell for the 10th straight year to a record low of 107,812, or around 18,000 lower than the NDC's worst-case projection of 126,000.
+
+2024 report projections (https://www.ocac.gov.tw/OCAC/SubSites/Pages/Detail.aspx?site=4f2460a2-3df4-44b1-b303-a8bc519c9ca8&nodeid=1966&pid=84592706)
+Taiwan population 2026 - StatisticsTimes.com: statisticstimes
+
+# Population of Taiwan
+
+|  |  |
+ --- |
+| Source | UN (World Population Prospects 2024) |
+| Date | 01 Mar 2026 |
+
+As of March 25, 2026, Taiwan’s population is estimated at
+23,038,720, based on linear interpolation between the
+most recent official reference dates in the United Nations population projections.
+
+As of July 1, 2026, the population of Taiwan is projected at 23,011,292, or 23.01 million,
+compared to 23,112,793, or 23.11 million, on July 1, 2025.
+
+Taiwan ranks 61st in the world by population on the
+237 countries and territories list. Taiwan is
+ranked 24th among 51 countries and territories in Asia.
+
+Taiwan population estimates [...] Taiwan population projections [...] | 2070 | 15,156,057 | 15,046,436 | -219,241 | -1.457 | 0.148 |
+| 2071 | 14,936,816 | 14,827,449 | -218,734 | -1.475 | 0.145 |
+| 2072 | 14,718,082 | 14,609,395 | -217,375 | -1.488 | 0.143 |
+| 2073 | 14,500,707 | 14,394,130 | -213,154 | -1.481 | 0.141 |
+| 2074 | 14,287,553 | 14,182,105 | -210,895 | -1.487 | 0.138 |
+| 2075 | 14,076,658 | 13,972,861 | -207,594 | -1.486 | 0.136 |
+| 2076 | 13,869,064 | 13,767,783 | -202,561 | -1.471 | 0.134 |
+| 2077 | 13,666,503 | 13,566,737 | -199,532 | -1.471 | 0.132 |
+| 2078 | 13,466,971 | 13,368,750 | -196,442 | -1.469 | 0.130 |
+| 2079 | 13,270,529 | 13,174,833 | -191,392 | -1.453 | 0.128 |
+| 2080 | 13,079,137 | 12,986,209 | -185,856 | -1.431 | 0.126 |
+| 2081 | 12,893,281 | 12,802,198 | -182,166 | -1.423 | 0.124 | (https://statisticstimes.com/demographics/country/taiwan-population.php)
+Taiwan Population (1950-2025) - Macrotrends: ## Taiwan Population (1950-2025)
+
+Population Economy Trade Health Education Development Labor Force Environment Crime Immigration Other
+
+Population Growth Rate Density Urban Rural Life Expectancy Birth Rate Death Rate Infant Mortality Rate Fertility Rate
+
+##### Total current population for Taiwan in 2025 was 23,974,031, a 0.1% increase from 2024.
+
+ Total population for Taiwan in 2024 was 23,950,214, a 0.11% increase from 2023.
+ Total population for Taiwan in 2023 was 23,923,276, a 0.13% increase from 2022.
+ Total population for Taiwan in 2022 was 23,893,394, a 0.14% increase from 2021. [...] Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates. The full historical dataset is available for download here: Population of Taiwan | Historical Data | 1950 - 2025. (https://www.macrotrends.net/global-metrics/countries/twn/taiwan/population)
+Taiwan Population (2026) - Worldometer: Yearly Population Growth Rate (%)
+
+ The current population of Taiwan is 23,042,017 as of Thursday, March 12, 2026, based on Worldometer's elaboration of the latest United Nations data1.
+ Taiwan 2026 population is estimated at 23,011,292 people at mid-year.
+ Taiwan population is equivalent to 0.28% of the total world population.
+ Taiwan ranks number 61 in the list of countries (and dependencies) by population.
+ The population density in Taiwan is 650 per Km² (1,683 people per mi²).
+ The total land area is 35,410 Km² (13,672 sq. miles).
+ 84.87% of the population is urban (19,529,266 people in 2026)
+ The median age in Taiwan is 45.4 years.
+
+1. U.N. Dept. of Economic and Social Affairs - Population Division. World Population Prospects: The 2024 Revision. (Medium-fertility variant). (https://www.worldometers.info/world-population/taiwan-population/)
+Population Projections for the R.O.C. (Taiwan): NDC’s population projections also correspondingly use as subjects R.O.C. citizens who reside in and have established household registration in Taiwan. [...] the timeframe of other countries’ population projections, and has decided to run the latest projections up to 2070 so that they are comparable to indicators relating to future population in the international sphere. [...] the timeframe of other countries’ population projections, and has decided to run the latest projections up to 2070 so that they are comparable to indicators relating to future population in the international sphere. (https://pop-proj.ndc.gov.tw/main_en/)
+Thought: I have not yet found the projected population of Japan for 2025, but I have found a projected population for Taiwan in 2025, which is approximately 23,974,031. I need to find the population of Japan for 2025 to calculate the fraction of Taiwan's population relative to Japan's population.
+Action: Search[Japan population 2025 estimate]
+Observation: Japan's Grim Demographic Reality - The Diplomat: This year, 2025, Japan has 123.4 million people and an estimated GDP of $4.3 trillion. It is now the world’s fifth largest economy, behind the U.S., China, Germany, and India. Its GDP was, at the time of writing, less than Nvidia’s market capitalization. The U.S. has 341.7 million people, and its GDP is expected to be somewhere just over $30 trillion.
+
+Nominal figures are of course problematic; for one thing, they don’t account for inflation or currency shifts (although Japan’s years of deflation and recent currency dive are not unconnected to its demographic issues). Using constant 2015 U.S. dollars to account for these, what we can see is that Japan’s economy has grown 40 percent over the past quarter century, while the U.S. economy has more than doubled. (https://thediplomat.com/2025/12/japans-grim-demographic-reality/)
+Japan Population (2026) - Worldometer: Yearly Population Growth Rate (%)
+
+ The current population of Japan is 122,648,562 as of Thursday, March 12, 2026, based on Worldometer's elaboration of the latest United Nations data1.
+ Japan 2026 population is estimated at 122,427,731 people at mid-year.
+ Japan population is equivalent to 1.47% of the total world population.
+ Japan ranks number 12 in the list of countries (and dependencies) by population.
+ The population density in Japan is 336 per Km² (870 people per mi²).
+ The total land area is 364,555 Km² (140,755 sq. miles).
+ 93.35% of the population is urban (114,292,213 people in 2026)
+ The median age in Japan is 50.2 years.
+
+1. U.N. Dept. of Economic and Social Affairs - Population Division. World Population Prospects: The 2024 Revision. (Medium-fertility variant). [...] | Rank | Urban Area | Population Estimate (2025) |
+ --- 
+| 1 | Tōkyō (Tokyo) | 33,412,512 |
+| 2 | Osaka | 12,964,145 |
+| 3 | Nagoya | 7,146,160 |
+| 4 | Fukuoka | 2,225,078 |
+| 5 | Sapporo | 1,964,519 |
+| 6 | Sendai | 1,256,440 |
+| 7 | Kitakyushu | 1,206,731 |
+| 8 | Hiroshima | 1,185,788 |
+| 9 | Naha | 1,060,017 |
+| 10 | Nara | 993,952 |
+| 11 | Okayama | 817,266 |
+| 12 | Kumamoto | 641,185 |
+| 13 | Otsu | 559,798 |
+| 14 | Kanazawa | 533,682 |
+| 15 | Himeji | 494,064 |
+| 16 | Kagoshima | 484,164 |
+| 17 | Toyohashi | 441,665 |
+| 18 | Matsuyama | 437,355 |
+| 19 | Takasaki [Maebashi] | 431,687 |
+| 20 | Niigata | 422,238 |
+| 21 | Numazu | 374,507 |
+| 22 | Oita | 372,190 |
+| 23 | Fukuyama | 355,352 |
+| 24 | Utsunomiya | 352,816 |
+| 25 | Takamatsu | 340,478 |
+| 26 | Yokkaichi | 332,173 | (https://www.worldometers.info/world-population/japan-population/)
+Demographics of Japan - Wikipedia: Based on 2012 data from the National Institute of Population and Social Security Research, Japan's population will keep declining by about one million people every year in the coming decades, which would leave it with a population of around 70 million by 2060 and 42 million by early 22nd century if the current projections do not change. More than 40% of the population is expected to be over the age of 65 in 2060. In 2021, the population declined by 644,000, the largest drop on record since 1945 and also reflecting a record low of 831,000 births. In 2013, more than 20 percent of the population of Japan were aged 65 and over. Many reasons are behind the decline, including the declining birthrates, as well as the ratio of men to women since the last measurements from the years of 2006 and [...] See also: Demographics of the Empire of Japan and Demographic history of Japan before the Meiji Restoration
+
+As of 2025, Japan was the world's twelfth-most populous country. Japan's population had declined by 0.8 percent from the time of the 2012 census, the first time it had declined since the 1945 census.
+
+Since 2010, Japan has experienced net population loss due to falling birth rates and minimal immigration, despite having one of the highest life expectancies in the world, at 85.00 years in 2016. It stood at 81.25 in 2006. Using the annual estimate for October of each year, the population peaked in 2008 at 128,083,960 and had fallen by 2,983,352 by October 2021. [...] ### Population density
+
+[edit]
+
+.svg)
+
+A map of Japan's population density by municipality, July 2025.
+
+In 2025, Japan's population density was 338 people per square kilometer (875 people per square mile). It ranks 41st in a list of countries by population density. Between 1955 and 1989, land prices in the six largest cities increased by 15,000%, +12% per year compounded. Urban land prices generally increased 40% from 1980 to 1987. In the six largest cities, the price of land doubled over that period. For many families, this trend put housing in central cities out of reach. (https://en.wikipedia.org/wiki/Demographics_of_Japan)
+[PDF] Statistical Handbook of Japan 2025: Type of households CHAPTER 2 POPULATION 13 3. Declining Birth Rate and Aging Population The population pyramid of 1950 shows that Japan had a standard-shaped pyramid with a broad base. The shape, however, has changed dramatically as both the birth rate and death rate have declined. The aged population (65 years old and over) in 2024 was 36.24 million, an increase of 17,000 persons from the previous year. On the other hand, the aged percentage of the total population has continued to rise consistently since 1950, reaching a record high of 29.3 percent. It is estimated that the figure will reach 38.7 percent by 2070. In Japan, the percentage of persons aged 65 years old and over exceeded 10 percent in 1985, but as of 1950, this percentage was already 11.4 percent in France and 10.2 percent [...] CHAPTER 2 POPULATION 9 From the 18th century through the first half of the 19th century, Japan's population remained steady at about 30 million. Following the Meiji Restoration in 1868, it began expanding in tandem with the drive to build a modern nation-state. In 1912, it reached 50 million, and in 1967, it surpassed the 100 million mark. However, Japan's population growth slowed afterward, with the rate of population change about 1 percent from the 1960s through the 1970s. Since the 1980s, it has declined sharply. The Population Census in 2015 marked the first decline in Japan's total population since the initiation of the Census in 1920. According to the Population Census in 2020, Japan's total population was 126.15 million, a decrease of 0.95 million people compared to the previous [...] Year Population (1,000) Age composition (%) 1) Change rate of annual basis (%) Population density (per km2) 0-14 years old 15-64 65 years old and over CHAPTER 2 POPULATION 11 2. Households (1) Household Size and Household Composition The Population Census shows that Japan had 55.70 million private households (excluding "institutional households" such as students in school dormitories) in 2020. Of that total, 54.2 percent were nuclear-family households, and 38.1 percent were one-person households. From the 1920s to the mid-1950s, the average number of household members remained about 5. However, due to the increase in one-person households and nuclear-family households since the 1960s, the average size of households was down significantly in 1970, to 3.41 members. The number of household (https://www.stat.go.jp/english/data/handbook/pdf/2025all.pdf)
+Japan Population - Trading Economics: ##### Members
+
+##### 
+
+# Japan Population
+
+## The total population in Japan was estimated at 123.8 million people in 2024, according to the latest census figures and projections from Trading Economics. Looking back, in the year of 1950, Japan had a population of 83.2 million people. source: Statistics Bureau of Japan
+
+## 
+
+### Population in Japan is expected to reach 123.50 Million by the end of 2025, according to Trading Economics global macro models and analysts expectations. In the long-term, the Japan Population is projected to trend around 122.80 Million in 2026 and 122.00 Million in 2027, according to our econometric models. (https://tradingeconomics.com/japan/population)
+Final Answer: The fraction of Taiwan's population (approximately 23,974,031) relative to Japan's population (approximately 123,500,000) is about 0.194, or 19.4%.
+
+=== Task 2 ===
+User: Compare the main display specs of iPhone 15 and Samsung S24.
+Thought: I need to find the main display specifications for both the iPhone 15 and the Samsung S24. This includes information like screen size, resolution, and display technology.
+Action: Search[iPhone 15 display specifications]
+Observation: iPhone 15 - Wikipedia: ## Hardware
+
+### Display
+
+The iPhone 15 features a 6.1-inch (155 mm) display with Super Retina XDR OLED technology at a resolution of 2556×1179 pixels and a pixel density of about 460 PPI with a refresh rate of 60 Hz. The iPhone 15 Plus features a 6.7-inch (170 mm) display with the same technology at a resolution of 2796×1290 pixels and a pixel density of about 460 PPI. Both models have an improved typical brightness of up to 1,000 nits, a peak HDR brightness of up to 1,600 nits, and a peak outdoor brightness of up to 2,000 nits.( The Dynamic Island feature, previously exclusive to iPhone 14 Pro, is now standard on iPhone 15, replacing the notch that was introduced in the iPhone X.( [...] SL 3D (depth/biometrics)
+Display15: 6.1 in (150 mm) 2556 × 1179 resolution, 19.5:9 aspect ratio (~460 ppi density) Super Retina XDR OLED, 60Hz, HDR10, 1000 nits (typ), 2000 nits (peak) supplied by Samsung Display( [...] | Wide Color Display (Display P3) | Yes |
+| True Tone Display | Yes |
+| Night Shift | Yes |
+| ProMotion Display | No |
+| Always-On Display | No |
+| HDR Display | Yes |
+| HDR 10 Content | Yes |
+| Dolby Vision | With HDR |
+| Dynamic Island | Yes |
+| Taptic | Haptic Touch |
+| Processor | Chip | Apple A16 Bionic |
+| Technology Node | 4 nm (N4P) |
+| Total Cores | 6 |
+| High-Performance Cores | 2 x Everest |
+| Energy-Efficiency Cores | 4 x Sawtooth |
+| Clock Speed | 3.46 GHz |
+| Bit | 64-bit |
+| Motion Coprocessor | Embedded in SoC |
+| Bus width | 64-bit |
+| Graphics Processor | Fifth generation Apple designed 5-core GPU |
+| Neural Engine | Fifth generation Apple designed 16-core Neural Engine (15.8 TOPS) |
+| Storage | 128 GB, 256 GB, 512 GB | (https://en.wikipedia.org/wiki/IPhone_15)
+iPhone 15 Display Sizes: Proportions and Features - SUPCASE: Each year, with a new iPhone release, the display size is one of the most hotly anticipated aspects. Finding that proper equilibrium between specs and pocket-friendliness is no easy feat. But fear not; we're here to evaluate whether the iPhone 15's display rocks it.
+
+## The Different iPhone Display Sizes
+
+iPhone 15 Display Sizes Proportions and Features
+
+Before we delve into the iPhone 15's display specifics, let's take a trip down memory lane and explore the evolution of display sizes. From the compact 3.5-inch display on the original iPhone to the gigantic 6.7-inch screen of the iPhone 14 Pro Max, Apple has clearly and consistently pushed the boundaries of tech. The soon-to-be-released iPhone 15 is slated to continue this with different display sizes: [...] ### The Goldilocks Zone - iPhone 15 and iPhone 15 Pro
+
+In the middle, there's the standard iPhone 15 and the more advanced iPhone 15 Pro, both equipped with a 6.1-inch Super Retina XDR display. This size strikes a perfect balance for most users, offering a generous screen real estate while remaining comfortable to use with one hand. The Pro variant boasts additional features like ProMotion technology for a smoother refresh rate, catering to avid gamers and creative professionals alike.
+
+### Super-sized Brilliance - iPhone 15 Pro Max and Plus [...] ### Super-sized Brilliance - iPhone 15 Pro Max and Plus
+
+For display connoisseurs and those who love to have it all, the iPhone 15 Plus and Pro Max are the top-tier choices. However, some say that there will be a separate Ultra model, but all these will remain speculation until the actual products are unveiled in September. Sporting a massive 6.7-inch Super Retina XDR display, these models are a media powerhouse, making binge-watching sessions and mobile gaming an absolute delight. While it might be too large for some users, those who crave an immersive visual experience will undoubtedly appreciate the stunning display.
+
+## Beyond the Size - Features that Make a Difference (https://supcase.com/blogs/blog/iphone-15-display-sizes-proportions-and-features?srsltid=AfmBOorb1Yal3zBGu7Z7zHk4mZchlzpMBvQRdJS-7gHx-sumNBjEgfz-)
+iPhone 15 Screen Sizes - Use Your Loaf: ### iPhone 15
+
+The iPhone 15 gains some of the features of the now discontinued iPhone 14 Pro such as the dynamic island, and the A16 Bionic chip.
+
+ A16 Bionic chip (6-core CPU, 5-core GPU, 16-core Neural Engine)
+ Display: 6.1" Super Retina XDR OLED
+ Screen resolution (points): 393 x 852
+ Native resolution (pixels): 1179 x 2556 (460 ppi)
+ Native Scale factor: 3x
+ Portrait size classes: w: Compact, h: Regular
+ Landscape size classes: w: Compact, h: Compact
+
+Adding the dynamic island gives the iPhone 15 the same 54 point high status bar as the Pro models. Note, as with the Pro models, that the top safe area inset is 59 points reducing the height of the safe area in portrait to 759 points: [...] A17 Pro chip (6-core CPU, 6-core GPU, 16-core Neural Engine).
+ Display: 6.7" Super Retina XDR OLED with ProMotion, Always-On display, and Dynamic Island.
+ Screen resolution (points): 430 x 932
+ Native resolution (pixels): 1290 x 2796 (460 ppi)
+ Scale factor: 3x
+ Portrait size classes: w: Compact, h: Regular
+ Landscape size classes: w: Regular, h: Compact
+
+Nothing changes with the screen size and resolution this year. The status bar is 54 points high with a top safe area inset of 59 points which gives the following safe area insets (same as the iPhone 15):
+
+ Safe Area Insets (portrait): top: 59, bottom: 34, left: 0, right: 0
+ Safe Area Insets (landscape): top: 0, bottom: 21, left: 59, right: 59
+
+### The Complete List of iPhones (and an iPod) [...] Safe Area Insets (portrait): top: 59, bottom: 34, left: 0, right: 0
+ Safe Area Insets (landscape): top: 0, bottom: 21, left: 59, right: 59
+
+### iPhone 15 Pro
+
+The iPhone 15 Pro keeps the same 6.1" display as the iPhone 14 Pro. It gains the A17 Pro chip, an action button, and USB 3 transfers via the new USB-C port:
+
+ A17 Pro chip (6-core CPU, 6-core GPU, 16-core Neural Engine).
+ Display: 6.1" Super Retina XDR OLED with ProMotion, Always-On display, and Dynamic Island.
+ Screen resolution (points): 393 x 852
+ Native resolution (pixels): 1179 x 2556 (460 ppi)
+ Native Scale factor: 3x
+ Portrait size classes: w: Compact, h: Regular
+ Landscape size classes: w: Compact, h: Compact (https://useyourloaf.com/blog/iphone-15-screen-sizes/)
+Apple iPhone 15 - Full phone specifications - GSMArena.com: |  |  |  |
+ --- 
+| Display | Type | Super Retina XDR OLED, HDR10, Dolby Vision, 1000 nits (HBM), 2000 nits (peak) |
+| Size | 6.1 inches, 91.3 cm2 (~86.4% screen-to-body ratio) |
+| Resolution | 1179 x 2556 pixels, 19.5:9 ratio (~461 ppi density) |
+| Protection | Ceramic Shield glass |
+
+|  |  |  |
+ --- 
+| Platform | OS | iOS 17, upgradable to iOS 26.3 |
+| Chipset | Apple A16 Bionic (4 nm) |
+| CPU | Hexa-core (2x3.46 GHz Everest + 4x2.02 GHz Sawtooth) |
+| GPU | Apple GPU (5-core graphics) |
+
+|  |  |  |
+ --- 
+| Memory | Card slot | No |
+| Internal | 128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM |
+|  | NVMe | [...] |  |  |  |
+ --- 
+| Misc | Colors | Black, Blue, Green, Yellow, Pink |
+| Models | A3090, A2846, A3089, A3092, iPhone15,4 |
+| SAR | 1.12 W/kg (head)     1.14 W/kg (body) |
+| SAR EU | 0.98 W/kg (head)     0.98 W/kg (body) |
+| Price | $ 350.00 / C$ 499.75 / £ 360.87 / € 438.00 / ₹ 69,900 |
+
+|  |  |  |
+ --- 
+| Our Tests | Performance | AnTuTu: 1354651 (v10)  GeekBench: 6526 (v6)  GFXBench: 60fps (ES 3.1 onscreen) |
+| Display | 1643 nits max brightness (measured) |
+| Camera | Photo / Video |
+| Loudspeaker | -26.2 LUFS (Good) |
+| Battery | Active use score 13:20h |
+| Battery (old) | Endurance rating 98h |
+|
+
+Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more
+
+ Review
+ Prices
+ Pictures
+ Compare
+ Opinions (https://www.gsmarena.com/apple_iphone_15-12559.php)
+Inside the iPhone 15 and iPhone 15 Pro: Here's How They Compare ...: iPhone 15 Pro Max
+
+The iPhone 15 Pro's display has a variable refresh rate that tops out at 120Hz and helps makes system animations, scrolling and video games look smooth.
+
+Both the iPhone 15 and iPhone 15 Pro feature the same size screen -- a 6.1-inch Super Retina XDR display with a 2,556x1,179-pixel resolution. The Pro's display, however, features ProMotion technology, which is Apple's way of saying it has a variable refresh rate between 10Hz and 120Hz. It results in smoother motion in videos, games and just scrolling through web pages compared with the the iPhone 15's fixed 60Hz refresh rate. When you aren't watching YouTube or gaming on your phone, the Pro will lower the refresh rate to conserve battery life. [...] |  | iPhone 15 | iPhone 15 Pro |
+ --- 
+| Display size, tech, resolution, refresh rate, brightness | 6.1-inch OLED; 2,556x1,179 pixels; 60Hz refresh rate; 1,000 nits | 6.1-inch OLED; 2,556x1,179 pixels; 120Hz adaptive refresh rate; 1,000 nits |
+| Pixel density | 460 ppi | 460 ppi |
+| Enclosure material | Aluminum with color-infused glass back | Titanium with textured matte glass back |
+| Dimensions (inches) | 2.82 x 5.81 x 0.31 in. | 2.78 x 5.77 x 0.32 in. |
+| Dimensions (millimeters) | 71.6 x 147.6 x 7.8 mm | 70.6 x 146.6 x 8.25 mm |
+| Weight (grams, ounces) | 171 g (6.02 oz) | 187 g (6.6 oz) |
+| Mobile software | iOS 17 | iOS 17 |
+| Camera | 48-megapixel (wide), 12-megapixel (ultrawide) | 48-megapixel (wide), 12-megapixel (ultrawide), 12-megapixel telephoto (3x optical) | (https://www.cnet.com/tech/mobile/inside-the-iphone-15-and-iphone-15-pro-heres-how-they-compare-and-which-to-buy/)
+Thought: I have gathered the display specifications for the iPhone 15. Now, I need to find the display specifications for the Samsung S24 to make a comparison.
+Action: Search[Samsung S24 display specifications]
+Observation: Galaxy S24 | Samsung Mobile Press: |  |  |  |  |  |
+ ---  --- 
+| Galaxy S24 | | | | |
+| Display | 6.2-inch FHD+\ Dynamic AMOLED 2X Display   Super Smooth 120Hz refresh rate (1~120Hz)  Vision booster | |
+| \Measured diagonally, Galaxy S24’s screen size is 6.2-inch in the full rectangle and 6.0-inch with accounting for the rounded corners, Galaxy S24+'s screen size is 6.7-inch in the full rectangle and 6.5-inch with accounting for the rounded corners; actual viewable area is less due to the rounded corners and camera hole. | |
+| Dimensions & Weight | 70.6 x 147 x 7.6mm, 168g (mmWave) / 167g (Sub6) | |
+| \Device weight may vary by market. | | (https://www.samsungmobilepress.com/media-assets/galaxy-s24?tab=specs)
+Samsung S24 series tech specs (S24, S24+, S24 FE, S24 Ultra): ## Samsung Galaxy S24 specs
+
+The Samsung Galaxy S24 introduces a 6.2-inch Dynamic AMOLED display with a smooth 120Hz refresh rate. Powering the device is a Qualcomm Snapdragon 8 Gen 3 processor. Other Samsung S24 specs include a 4,000mAh battery and a triple camera setup on the back.
+
+## Samsung Galaxy S24+ specs
+
+The Samsung S24+ specs include a 6.7-inch Dynamic AMOLED display with a smooth 120Hz refresh rate. Under the hood, the Galaxy S24+ is powered by a Qualcomm Snapdragon 8 Gen 3 processor, and other specs include a triple camera setup and a 4,900mAh battery.
+
+## Samsung Galaxy S24 FE specs [...] ​Savings: 73.76%
+
+  Shop Galaxy S24+
+
+  ​Display
+
+  + ​Size: 6.7-inch
+  + ​Resolution: 3120 x 1440 pixels, 19.5:9 ratio, 513 ppi
+  + ​Technology: Dynamic AMOLED
+  + ​Refresh rate: 120Hz
+  + ​Peak brightness: 2600 nits
+
+  ​Display features
+
+  + ​HDR support
+  + ​Scratch-resistant glass (Corning Gorilla Glass Victus 2)
+  + ​Ambient light sensor
+  + ​Proximity sensor
+  + ​Always-on display
+
+  ​Hardware
+
+  + ​Chip: Qualcomm Snapdragon 8 Gen 3 SM8650 (4 nm)
+  + ​GPU: Adreno 750 (1 GHz)
+  + Memory (RAM): 12GB
+  + ​Storage: 256GB, 512GB
+  + ​Operating System: Android (14), One UI 6.1.1 – up to 7 major Android upgrades
+
+  ​Battery
+
+  + ​Capacity: 4900mAh
+  + ​Type: Li-Ion
+  + ​Charging: Fast charging, Qi wireless charging, Reverse wireless charging
+
+  ​Charging speed [...] ​Savings: 77.46%
+
+  Shop Galaxy S24
+
+  ​Display
+
+  + ​Size: 6.2-inch
+  + Resolution: 2340 x 1080 pixels, 19.5:9 ratio, 416 ppi
+  + ​Technology: Dynamic AMOLED
+  + ​Refresh rate: 120Hz
+  + ​Peak brightness: 2600 nits
+
+  ​Display features
+
+  + ​HDR support
+  + ​Scratch-resistant glass (Corning Gorilla Glass Victus 2)
+  + ​Ambient light sensor
+  + ​Proximity sensor
+  + ​Always-on display
+
+  ​Hardware
+
+  + ​Chip: Qualcomm Snapdragon 8 Gen 3 SM8650-AB (4 nm)
+  + ​GPU: Adreno 750 (1 GHz)
+  + ​Memory (RAM): 8GB, 12GB
+  + ​Storage: 128GB (UFS 3.1), 256GB, 512GB
+  + ​Operating System: Android (14), One UI 6.1.1 – up to 7 major Android upgrades
+
+  ​Battery
+
+  + ​Capacity: 4000 mAh
+  + ​Type: Li-Ion
+  + ​Charging: Fast charging, Qi wireless charging, Reverse wireless charging
+
+  ​Charging speed (https://www.backmarket.com/en-us/c/samsung/samsung-s24-tech-specs?srsltid=AfmBOopdbaczMXGgt9RafcVuzCaxNObUh4QRQVzle1hsX7weSn8tEQ50)
+Samsung Galaxy S24 - Full phone specifications - GSMArena.com: |  |  |  |
+ --- 
+| Display | Type | Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak) |
+| Size | 6.2 inches, 94.4 cm2 (~90.9% screen-to-body ratio) |
+| Resolution | 1080 x 2340 pixels, 19.5:9 ratio (~416 ppi density) |
+| Protection | Corning Gorilla Glass Victus 2 |
+
+|  |  |  |
+ --- 
+| Platform | OS | Android 14, up to 7 major Android upgrades, One UI 8.0 |
+| Chipset | Qualcomm SM8650-AC Snapdragon 8 Gen 3 (4 nm) - USA/Canada/China Exynos 2400 (4 nm) - International |
+| CPU | 8-core (1x3.39GHz Cortex-X4 & 3x3.1GHz Cortex-A720 & 2x2.9GHz Cortex-A720 & 2x2.2GHz Cortex-A520) 10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520) |
+| GPU | Adreno 750 (1 GHz) - USA/Canada/China Xclipse 940 - International | [...] |  |  |  |
+ --- 
+| Misc | Colors | Onyx Black, Marble Grey, Cobalt Violet, Amber Yellow, Jade Green, Sandstone Orange, Sapphire Blue |
+| Models | SM-S921B, SM-S921B/DS, SM-S921U, SM-S921U1, SM-S921W, SM-S921N, SM-S9210, SM-S921E, SM-S921E/DS |
+| SAR | 1.23 W/kg (head)     1.10 W/kg (body) |
+| SAR EU | 0.87 W/kg (head)     1.35 W/kg (body) |
+| Price | £ 316.00 / € 451.00 / $ 298.44 / C$ 517.00 |
+
+|  |  |  |
+ --- 
+| Our Tests | Performance | AnTuTu: 1218977 (v9), 1696727   (v10)  GeekBench: 5833 (v5), 6747 (v6)  3DMark: 4183 (Wild Life Extreme) |
+| Display | 1401 nits max brightness (measured) |
+| Camera | Photo / Video |
+| Loudspeaker | -25.2 LUFS (Very good) |
+| Battery | Active use score 12:06h |
+| [...] #### Samsung Galaxy S24 reviews
+
+Samsung Galaxy S24 review
+
+#### Related devices The devices our readers are most likely to research together with Samsung Galaxy S24
+
+Phone  
+Samsung Galaxy S26
+Phone  
+Samsung Galaxy S25
+Phone  
+Samsung Galaxy S23
+Phone  
+Samsung Galaxy S25 FE
+Phone  
+Samsung Galaxy S24 FE
+Phone  
+Samsung Galaxy S26 Ultra
+
+More related devices
+
+#### Popular from Samsung
+
+Phone  
+Samsung Galaxy S26 Ultra
+Phone  
+Samsung Galaxy S26
+Phone  
+Samsung Galaxy S26+
+Phone  
+Samsung Galaxy S25 Ultra
+Phone  
+Samsung Galaxy A56
+Phone  
+Samsung Galaxy A17
+
+More from Samsung
+
+Home
+News
+Reviews
+Compare
+Coverage
+Glossary
+FAQ
+RSS
+Youtube
+Instagram
+TikTok
+Facebook
+Twitter
+
+© 2000-2026 GSMArena.com
+Mobile version
+Android app
+Tools
+Contact us
+Merch store
+Privacy
+Terms of use (https://www.gsmarena.com/samsung_galaxy_s24-12773.php)
+Samsung Galaxy S24 - Wikipedia: ## Specifications
+
+[edit]
+
+### Display
+
+[edit]
+
+The Galaxy S24 and S24+ use a "Dynamic AMOLED 2X" display with HDR10+ support, 2600 nits of peak brightness, LTPO backplane, "dynamic tone mapping" technology, and Corning Gorilla Glass Victus 2. The Galaxy S24 FE has 1900 nits of peak brightness and LTPS backplane. All models use an ultrasonic in-screen fingerprint sensor, except the S24 FE which uses an optical in-screen fingerprint sensor. The S24 series uses a variable refresh rate display with a range of 1 Hz or 24 Hz to 120 Hz, except the S24 FE which has a range of 60 Hz to 120 Hz.
+
+The Galaxy S24 Ultra, in addition to the features of the S24+, uses Corning Gorilla Glass Armor glass on its display, but it drops the curved edges seen in the Galaxy S23 Ultra & Galaxy S22 Ultra. [...] | Spec | Galaxy S24 | Galaxy S24+ | Galaxy S24 Ultra | Galaxy S24 FE |
+ ---  --- 
+| Display size | 6.2 in (157 mm) | 6.7 in (170 mm) | 6.8 in (173 mm) | 6.7 in (170 mm) |
+| Resolution | 2340×1080 | 3120×1440 | 2340×1080 |
+| Density | ~416 ppi | ~513 ppi | ~505 ppi | ~385 ppi |
+| Aspect ratio | 19.5:9 |
+| Max refresh rate | 120 Hz |
+| Variable refresh rate | 1 Hz to 120 Hz | 60 Hz to 120 Hz |
+| Panel | Dynamic LTPO AMOLED 2X, HDR10+ |
+| Cover glass | Gorilla Glass Victus 2 | Gorilla Glass Armor | Gorilla Glass Victus Plus |
+
+### Camera
+
+[edit] [...] | Front camera | 12 MP, f/2.2, 25mm (wide), PDAF Dual video call, Auto-HDR, HDR10+ 4K@30/60fps, 1080p@30/60fps |
+| Display | Dynamic AMOLED 2X, Infinity-O, capacitive touchscreen, HDR10+, 1B colors, peak brightness 2600 nits, 120 Hz refresh rate S24: 6.2 in (160 mm) 2340 × 1080 S24+: 6.7 in (170 mm) 3120 × 1440 S24 Ultra: 6.8 in (170 mm) 3120 × 1440 S24 FE: 6.7 in (170 mm) 2340 × 1080 |
+| Sound | Stereo speakers, Dolby Atmos |
+| Connectivity | Wi-Fi 6E, tri-band, Wi-Fi Direct Bluetooth 5.3, A2DP, LE S24+ and S24 Ultra: UWB US models only: 5G mmWave | (https://en.wikipedia.org/wiki/Samsung_Galaxy_S24)
+Galaxy S24 Series: Discover all the new and exciting features!: 11 Measured diagonally, Galaxy S24 Ultra's screen size is 6.8 inches in the full rectangle and 6.8 inches accounting for the rounded corners, Galaxy S24's screen size is 6.2 inches in the full rectangle and 6 inches accounting for the rounded corners and Galaxy S24+'s screen size is 6.7 inches in the full rectangle and 6.5 inches accounting for the rounded corners; actual viewable area is less due to the rounded corners and camera hole. [...] ### Improved screen display
+
+You’ll also be able to enjoy your shows, games and more on larger screens, with the Galaxy S24 Ultra boasting a 6.8 inch display, the Galaxy S24+ with its 6.7 inch display and a 6.2 inch display on the Galaxy S2411.  
+  
+The Galaxy S24 Ultra's screen is less reflective compared to the Galaxy S23 Ultra's, making it more comfortable for you to use, even in direct sunlight!
+
+Improved screen display Improved screen display
+
+### Battery (https://www.samsung.com/au/members/whats-new/galaxy-s24-series-discover-all-the-new-and-exciting-features/?srsltid=AfmBOoretDjYUz1kUtHrQf0nZyZFEtIIyUshHhvyT-9A43HHRLXu82XA)
+Final Answer: The iPhone 15 features a 6.1-inch Super Retina XDR OLED display with a resolution of 2556 x 1179 pixels, a pixel density of ~460 ppi, a refresh rate of 60 Hz, and a peak brightness of 2000 nits. In contrast, the Samsung S24 has a 6.2-inch Dynamic AMOLED 2X display with a resolution of 2340 x 1080 pixels, a pixel density of ~416 ppi, a refresh rate of 120 Hz, and a peak brightness of 2600 nits.
+
+=== Task 3 ===
+User: Who is the CEO of the startup 'Morphic' AI search?
+Thought: I need to find out who the current CEO of the startup 'Morphic' AI search is. I'll search for the latest information regarding the company's leadership.
+Action: Search[Morphic AI search CEO]
+Observation: Morphic holding CEO sells shares worth over $1.2 million: The acquisition, anticipated to finalize in the third quarter of 2024, is seen as a strategic move for Eli Lilly, potentially positioning the company to enter the first-line ulcerative colitis market. Morphic's lead drug, MORF-057, currently under multiple phase 2 studies for the treatment of ulcerative colitis and Crohn's disease, is at the heart of this deal. [...] In other recent news, Morphic Holding has been the subject of several significant developments. Following the announcement of Eli Lilly (NYSE:LLY)'s plans to acquire Morphic in a $3.2 billion deal, both TD Cowen and RBC Capital have downgraded Morphic's stock. TD Cowen shifted its rating from Buy to Hold, and RBC Capital moved from Outperform to Sector Perform, both aligning their price targets with the acquisition price of $57 per share. [...] # Morphic holding CEO sells shares worth over $1.2 million
+
+By
+
+Company News
+
+Published 07/10/2024, 05:37 PM
+
+Morphic holding CEO sells shares worth over $1.2 million
+
+View all comments (0)0
+
+Morphic holding CEO sells shares worth over $1.2 million
+
+Morphic holding CEO sells shares worth over $1.2 million
+
+Morphic Holding, Inc. (NASDAQ:MORF) President and CEO, Praveen P. Tipirneni, has made significant transactions in the company's stock, according to a recent SEC filing. The executive sold 21,582 shares of common stock on July 8, 2024, at prices ranging from $55.79 to $55.80, resulting in a total value of over $1.2 million. (https://www.investing.com/news/company-news/morphic-holding-ceo-sells-shares-worth-over-12-million-93CH-3514690)
+Morphic Holding Inc CEO Praveen Tipirneni Sells 13,923 Shares: Over the past year, the insider has sold a total of 54,330 shares and has not made any purchases of the company's stock.
+
+The insider transaction history at Morphic Holding Inc reveals a pattern of insider activity. In the past year, there have been 3 insider buys and 23 insider sells.
+
+Morphic Holding Inc CEO Praveen Tipirneni Sells 13,923 Shares
+
+Morphic Holding Inc CEO Praveen Tipirneni Sells 13,923 Shares
+
+ 
+
+On the date of the insider's recent transaction, shares of Morphic Holding Inc were trading at $27.49, resulting in a market cap of $1.351 billion.
+
+The stock's price-to-GF-Value ratio stands at 59.76, with a GF Value of $0.46, indicating that Morphic Holding Inc is significantly overvalued according to GuruFocus' valuation metrics. [...] Morphic Holding Inc CEO Praveen Tipirneni Sells 13,923 Shares
+
+Morphic Holding Inc CEO Praveen Tipirneni Sells 13,923 Shares
+
+ 
+
+The GF Value is determined by considering historical trading multiples such as price-earnings ratio, price-sales ratio, price-book ratio, and price-to-free cash flow, along with a GuruFocus adjustment factor based on the company's historical returns and growth, and future business performance estimates provided by Morningstar analysts. [...] Terms
+ Privacy
+ Privacy Dashboard
+ Feedback
+
+© 2026 All rights reserved.
+
+About our ads  Advertising  Careers
+
+# Yahoo Finance
+
+ Yahoo Finance
+
+Mail
+
+Sign in
+
+GuruFocus.com
+
+# Morphic Holding Inc CEO Praveen Tipirneni Sells 13,923 Shares
+
+GuruFocus Research
+
+1 min read
+
+MORF
+
+On January 16, 2024, CEO of Morphic Holding Inc (NASDAQ:MORF), Praveen Tipirneni, sold 13,923 shares of the company, according to a recent SEC Filing. Morphic Holding Inc is a biopharmaceutical company focused on the discovery and development of oral small-molecule integrin therapeutics for serious chronic diseases, including fibrosis, cancer, and autoimmune conditions.
+
+ Warning! GuruFocus has detected 2 Warning Signs with MORF. (https://finance.yahoo.com/news/morphic-holding-inc-ceo-praveen-120402383.html)
+Morphic - 2026 Company Profile & Team - Tracxn: Jaynti Kanani is the current CEO of Morphic. They are also angel investors in 19 startups, including Polygon.
+
+Morphicis headquartered in San Francisco, United States.
+
+Morphicis a funded company,having raised a total of  $\\\\\ in its 1st and only funding round.
+
+Explore our recently published companies
+
+ GAYA BAZAAR - Gaya based, 2023 founded, Unfunded company
+ Nexogenius Technologies - Rajkot based, 2023 founded, Unfunded company
+ Xcelsior Data Services - Puducherry based, 2022 founded, Unfunded company
+
+ Ptc Shop - Australia based, 2009 founded, Unfunded company
+ Servicelshop - San Andres Cholula based, Public company
+ TCI Chemicals - Tokyo based, 1946 founded, Unfunded company
+
+Tracxn powers 1,000+ customers across 30+ countries [...] Your browser was unable to load all of Tracxn resources. They may have been blocked by your firewall, proxy or browser configuration. Press Ctrl+F5 or Ctrl+Shift+R to have your browser try again and if that doesn't work, click here to retry or mail us at hi@tracxn.com
+
+Internal Server Error
+
+# Morphic - Company Profile
+
+Last updated:
+
+Claim ProfileSuggest Edits
+
+ Linkedin
+ Twitter
+ Facebook
+ Email
+ Copy Url
+
+ Request page removal
+
+## Morphic - About the company
+
+Morphic is an unfunded company based in San Francisco (United States), foundedbyJaynti Kanani. It operates as a Morphic — A new era of storytelling. Morphic has not raised any funding yet.
+
+### Company Details
+
+Morphic is transforming the future of storytelling using breakthrough technologies.
+
+Website
+:   morphic.com
+
+Social [...] Website
+:   morphic.com
+
+Social
+
+Key Metrics
+
+Location
+
+San Francisco, United States
+
+Stage
+
+Unfunded
+
+Similar Companies
+
+AMD & 3895 more
+
+View Morphic's full profile
+
+Sign up to download Morphic's company profile
+
+## Morphic's funding and investors
+
+Morphic has not raised any funding rounds yet.
+
+## Morphic's founders and board of directors
+
+Founder? Claim Profile
+
+The founders of MorphicisJaynti Kanani.
+
+Here are the details of Morphic'skey team members:
+
+ Jaynti Kanani: Founder & CEO of Morphic and founder of 1 other company. They are also an angel investor in 19 startups.
+
+  Contact Info:1 email address
+
+View details ofMorphic's Founder profiles and Board Members
+
+Access Tracxn on any website
+
+Our Google Chrome extension lets you view company details while browsing their websites (https://tracxn.com/d/companies/morphic/__QREWaDzuHM-XW-PFwSgyqKupVzTD3aOF5VD9L0I9mSw)
+Ajay Chauhan - CEO & Founder at Morphic It Solutions - LinkedIn: - Feeling grateful and proud to receive a Jury Nomination for Awards 2025 from SPEC India. Heartfelt thanks to CEO Milind sir ,Minal S. Ma’am (CEO &…  
+Liked by Ajay Chauhan  
+View Post  
+Activity Image
+
+- 🎙️ The Voice Behind 7Span Every startup has noise. Few have a clear voice. This isn’t about titles or branding. It’s about the thinking, values…  
+Liked by Ajay Chauhan  
+View Post  
+Activity Image [...] - Two days into posting on LinkedIn… And I caught myself thinking, “When will I become a LinkedIn Top Voice?” For a second, I had to laugh. Here I…  
+Liked by Ajay Chauhan  
+View Post  
+Activity Image
+
+- Example of how useful AI can be in branding: Geminus had no assets. We built an ownable photographic world, and a blueprint system to peer inside…  
+Liked by Ajay Chauhan  
+View Post  
+Activity Image
+
+- AWS Ahmedabad Community  
+Liked by Ajay Chauhan  
+View Post  
+Activity Image
+
+- Hello everyone, hope you’re doing well. My brother Dr. Chirag Ruparel and I recently visited the #VibrantGujaratRegionalConference at Marwadi…  
+Liked by Ajay Chauhan  
+View Post  
+Activity Image [...] - Leadership with Gen Z in 2026 isn’t about authority, it’s about authenticity. When your team asks you to dance, you don’t manage… you join…  
+Liked by Ajay Chauhan  
+View Post  
+Activity Image
+
+- Celebrating 10 amazing years at Radixweb Grateful for the journey filled with learning, growth, collaboration, and continuous innovation. It’s…  
+Liked by Ajay Chauhan  
+View Post  
+Activity Image
+
+- From Idea to Impact: A Powerful Case Study 🚀 Most products fail not because of tech. But because of a lack of clarity. Our recent case study with…  
+Liked by Ajay Chauhan  
+View Post  
+Activity Image (https://in.linkedin.com/in/ajay-chauhann)
+Meet The Morphic Management Team: You are currently viewing the US version of the website.
+
+View EU version
+
+Morphic
+
+Management Team Board of Directors Scientific Advisors
+
+## Management Team
+
+Successful track record of developing and commercializing innovative and clinically significant healthcare technologies.
+
+Photo of Mike Gutteridge
+
+### Mike Gutteridge
+
+President and CEO
+
+31 years of healthcare experience, 25 of which have been within the medical devices sector in numerous global leadership roles with a proven track record of market development and sales and marketing execution and an extensive global network in GI, Bariatrics and Diabetes. Served as Vice President of International Sales and Marketing at Apollo Endosurgery and was an officer of the company Apollo Endosurgery; Smith and Nephew; ArthroCare Corporation [...] Mr. Lerdal founded KC Holdings, Inc., a company formed to take KENETECH Corporation private through a management buyout. Mr. Lerdal previously held the position as President and CEO of KENETECH Corporation, one of the world’s largest developer, constructor and operator of wind energy plants.
+
+Mr. Lerdal currently serves as Chairman of the Board for Leaf Clean Energy, Element Markets, LLC and Empower Energies, Inc., and sits on the Board of Directors for Southern Current, Allied Minds, PLC (LSE:ALM), and acts as a consultant to Northleaf Capital Partners. Mr. Lerdal previously served on the Board of Directors to Onsite Energy Corporation, Medley Capital Corporation, Trading Emissions, PLC, TerraForm Power, Inc. and TerraForm Global, Inc. [...] LinkedIn Profile
+
+### Jane Wright
+
+Chief Financial Officer
+
+Jane Wright was appointed Chief Financial Officer of Morphic Medical in August 2025, bringing over 30 years of finance and operations leadership. CIMA-qualified since 1994, she has spent the past 18 years in senior positions within international medical device companies, combining deep financial expertise with a commitment to operational excellence. She has a proven record of building global infrastructures, enhancing efficiency, ensuring regulatory compliance, and delivering transformative change, most notably at Apollo Endosurgery and ArthroCare Corporation.
+
+LinkedIn Profile
+
+Photo of Stephen Linhares
+
+### Stephen Linhares
+
+Vice President of Clinical, Regulatory and Quality (https://morphicmedical.com/meet-the-team/)
+Thought: I have found information about a company named Morphic Holding, which is involved in biopharmaceuticals, but I need to confirm if this is the same Morphic that the user is asking about. Additionally, I found a mention of a different Morphic startup that focuses on storytelling, led by Jaynti Kanani. I need to clarify which Morphic the user is referring to and confirm the CEO's name.
+Action: Search[Morphic AI startup CEO Jaynti Kanani]
+Observation: Jaynti Kanani - Founder CEO at Morphic - getprog.ai: Jaynti Kanani is a founder and CEO with 13 years of engineering experience, best known as a co-founder of Polygon (Matic) and currently leading Morphic from the UAE. He blends protocol-level blockchain engineering—authoring changes to the Bor consensus, Heimdall validator, and PoS bridge contracts—with developer-facing tooling like matic.js and WalletConnect SDKs. Hands-on across Solidity, Go and JavaScript/React Native, he focuses on scalability and crypto‑economic tradeoffs for Layer‑2 systems, especially Plasma/state fraud proofs and UX improvements for DApps. His contributions span forking consensus engines and tweaking genesis/difficulty logic to practical fixes like node-friendly library builds and SDK refactors, reflecting both deep protocol intuition and product sensibility. With [...] API
+FAQTop ExpertsChrome ExtensionSign in
+
+Jaynti Kanani
+
+Founder CEOat Morphic
+
+United Arab Emirates
+
+email-iconphone-icongithub-logolinkedin-logotwitter-logostackoverflow-logofacebook-logo
+
+Join Prog.AI to see contacts
+
+email-iconphone-icongithub-logolinkedin-logotwitter-logostackoverflow-logofacebook-logo
+
+Join Prog.AI to see contacts
+
+### Summary
+
+🤩
+
+Rockstar
+
+🎓
+
+Top School [...] both deep protocol intuition and product sensibility. With a background in data science, he takes a pragmatic, metrics-driven approach and actively collaborates with the Ethereum developer community to drive usable decentralized systems. (https://www.getprog.ai/profile/1692593)
+Jaynti-Kanani - Our Crypto Talk: Jaynti Kanani is the co-founder of Polygon (formerly Matic Network), launched in 2017 alongside Sandeep Nailwal and others. He played a key role in building Ethereum scaling solutions using Plasma and PoS chains. Under his leadership, Polygon became a major blockchain platform and one of India’s first crypto unicorns. In October 2023, Kanani stepped back from daily operations to pursue new ventures and later founded Morphic Studio, an AI-based animation startup.
+
+Hero Image
+Facebook
+X
+LinkedIn
+Facebook
+
+### Related reads
+
+Gene-Deyev
+
+Hedy-Wang
+
+Ben-Putley
+
+Alexis-Sirkia
+
+Hero Image
+Facebook
+X
+LinkedIn
+Facebook
+
+### Related reads
+
+Gene-Deyev
+
+Hedy-Wang
+
+Ben-Putley
+
+Alexis-Sirkia
+
+## The Talk
+
+Real voices. Real reactions.
+
+## Fetching related reads
+
+### Read Other Founders' Corner articles (https://web.ourcryptotalk.com/news/jaynti-kanani)
+AI startup Morphic unveils AI-powered anime DQN and launches US ...: Notebookcheck Logo
+Notebookcheck Logo
+dark mode
+light mode
+EN Flag
+DE Flag
+US Flag
+ES Flag
+FR Flag
+IT Flag
+NL Flag
+PL Flag
+PT Flag
+RU Flag
+TR Flag
+SE Flag
+CN Flag
+HU Flag
+
+# AI startup Morphic unveils AI-powered anime DQN and launches US$1 million Creator's Fund
+
+A stylised character scene from Morphic's AI-powered anime DQN, shown mid-performance in a red-lit setting (Image source: Morphic via YouTube)
+
+Morphic, Inc., a Silicon Valley–based artificial intelligence company founded by Polygon co-founder Jaynti Kanani, has announced its first original anime series titled DQN. The show is being developed in collaboration with Tokyo-based director Kushagra Kushwaha and his animation studio 4861. (https://www.notebookcheck.net/AI-startup-Morphic-unveils-AI-powered-anime-DQN-and-launches-US-1-million-Creator-s-Fund.1028030.0.html)
+Why Did Polygon Co-Founder Jaynti Kanani Step Down? - BeInCrypto: Edited by  
+Michael Washburn
+
+04 October 2023
+ 17:15 UTC
+
+ Polygon co-founder, Jaynti Kanani, steps down to focus on new ventures, announcing his departure on X (Twitter).
+ Kanani's LinkedIn profile reveals he founded two firms, Mozak and Morphic, the latter focused on AI and media.
+ Despite the AI focus, Kanani's startup Mozak is creating a trustless platform for the new web, suggesting continued Web3 interest.
+
+Promo
+
+#AI News
+
+#Polygon (MATIC) News
+
+Polygon co-founder Jaynti Kanani took to X (Twitter) to announce that he has stepped down from handling day-to-day responsibilities. He mentioned focusing on new adventures, but was somewhat vague on the specifics. [...] Read more: How To Buy Polygon (MATIC) and Everything You Need To Know
+
+Polygon’s other co-founder, Sandeep Nailwal, wrote a heartfelt paean for his former partner on X. He posted:
+
+> “Man this makes me emotional. What a ride we’ve had together brother. But its just the start for Polygon, i wish we could’ve done more for longer together in this crazy journey that is Polygon. But hey, you got to do what you got to do.
+>
+> Lets keep pushing Polygon ahead together, inside or outside of Polygonlabs, it doesn’t matter. Keep killing it Legend!”
+
+Sponsored
+
+Sponsored
+
+## Polygon’s Jaynti Kanani Founded an AI Startup
+
+Kanani has not revealed all about his future venture. However, his LinkedIn profile shows he founded two new firms, “Mozak” in April 2023 and “Morphic” in June 2023. [...] Jaynti Kanani Polygon
+
+Screenshot of the “Experience” section of Jaynti Kanani’s LinkedIn profile
+
+Morphic’s LinkedIn page has very few details as of now. The “About” section says:
+
+> “Creating great content through innovative technology.”
+
+However, Abhinav Vishwa, the CTO at Morphic, wrote a LinkedIn post 2 months ago, which mentioned that they are “Working on something exciting at the intersection of Generative AI and Media.”
+
+## Is Kanani Ditching Web3?
+
+Generative AI has taken the market by storm this year with the launch of chatbots such as OpenAI’s ChatGPT and Google’s Bard. It has attracted the attention of tech giants such as Google, Amazon, Apple, and many more.
+
+Read more: 9 ChatGPT Prompts And Tips To Craft The Perfect Job Description. (https://beincrypto.com/polygon-co-founder-jaynti-kanani-step-down/)
+Polygon co-founder Jaynti Kanani steps down, starts up two new ...: “But hey, you got to do what you got to do. Let's keep pushing Polygon ahead together, inside or outside of Polygonlabs, it doesn't matter. Keep killing it Legend!,” he added.
+
+According to Kanani’s LinkedIn profile, he founded Mozak, a new web startup in April 2023 and Morphic, a content-developing startup using innovative technologies in June 2023. Not much is known further about these ventures at the moment.
+
+> Man this makes me emotional. What a ride we've had together brother. But its just the start for Polygon, i wish we could've done more for longer together in this crazy journey that is Polygon. But hey, you got to do what you got to do. Lets keep pushing Polygon ahead together,… — Sandeep Nailwal | sandeep. polygon (@sandeepnailwal) October 4, 2023
+
+Kanani's journey [...] This development comes two months after Polygon reshuffled its top executives, naming Marc Boiron as the new CEO who was earlier the chief legal officer of the startup, among other changes.
+
+Kanani took to X on October 4 to share the update. He wrote, “After kickstarting Polygon in 2017, around 6 months back, I decided to step back from the day-to-day grind. I'm more confident in Polygon's bright future and passionate community. I'll be focusing on new adventures while still cheering and contributing to Polygon from the sidelines. Bullish on Polygon 2.0!”
+
+Responding to Moneycontrol's queries, Polygon's co-founder Sandeep Nailwal said, "He (Kanani) took a back seat 6-8 month back from day to day ops. He wanted to do something new." [...] |  |
+
+|  |
+
+comscore
+Tap & Unlock Your Funds! up to ₹50 lakhs
+
+My Account
+
+Follow us on:
+
+Network 18
+Moneycontrol
+Moneycontrol PRO
+Moneycontrol  PRO
+
+Powered By
+
+See the top gainers, losers, invest and get updated what's happening in the crypto market
+
+Invest Now
+
+Powered By InCred Money
+
+InCred Money
+
+Discover the secret world of unlisted shares — analyse India's top pre-IPO companies and invest before they hit the markets
+
+Invest Now
+
+LAMF
+LAMF
+
+# Polygon co-founder Jaynti Kanani steps down, starts up two new ventures
+
+join Us On WhatsApp
+Follow Us On Google
+Add as a Preferred Source on Google
+
+Jaynti Kanani, co-founder of the layer 2 blockchain startup Polygon has quit to focus on his two new ventures that he founded in 2023. (https://www.moneycontrol.com/news/business/startup/polygon-co-founder-jaynti-kanani-quits-11478741.html)
+Final Answer: The CEO of the startup 'Morphic' AI search is Jaynti Kanani.
+
